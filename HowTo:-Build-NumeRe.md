@@ -2,7 +2,7 @@ Building this application can be done in multiple ways, but is (for the moment) 
 We do only support TDM-GCC-64 v10.3.0 out-of-the-box, but it is likely that also other compilers will build the application just fine.
 
 ## Recommended: the easy way
-We recommend to use our prepared compiler suite containing a TDM-GCC-64 v10.3.0 together and all necessary libs and combine it with Code::Blocks. You can then just unpack the compiler on your machine (something like `C:\TDM-GCC-64` is recommended), add the bin path to your `PATH` environment variable (`C:\TDM-GCC-64\bin` in this case) and then (after cloning the repository and initializing the submodules) just load the project file NumeRe.cbp in Code::Blocks and give it a go (recommended target is "Profiling_x64").
+We recommend to use our prepared compiler suite containing a TDM-GCC-64 v10.3.0 and all necessary libs for NumeRe and combine it with Code::Blocks. You can then just unpack the compiler on your machine (something like `C:\TDM-GCC-64` is recommended), add the bin folder path to your `PATH` environment variable (`C:\TDM-GCC-64\bin` in this case) and then (after cloning the repository and initializing the submodules) just load the project file NumeRe.cbp in Code::Blocks and give it a go (recommended target is "Profiling_x64").
 
 ### Step-by-step
 1. Install NumeRe into the default directory `C:\Software\NumeRe`, so that you have all libs, images and other resource files prepared (you can also do the whole thing manually, but why should you?)
