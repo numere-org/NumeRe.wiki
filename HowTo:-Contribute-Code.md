@@ -12,7 +12,7 @@ We organize the whole codebase in distinct sections: GUI, Kernel and some smalle
 ## Necessary tools
 For the moment, we only support a Code::Blocks project. The team is working on adding a possibility to use VS Code to develop, but we require newertheless that all changes are compilable within Code::Blocks. There's no plan to migrate completely to VS Code.
 
-We work on a GCC distribution called TDM-GCC, where we also supply a complete toolchain with all necessary binaries right here: [TDM-GCC-32](https://sourceforge.net/projects/numere/files/Compiler%20suite%20for%20building%20NumeRe/TDM-GCC-32-920-Compiler-Suite-for-NumeRe.7z/download)
+For possible ways of building the application, see [this](https://github.com/numere-org/NumeRe/wiki/HowTo:-Build-NumeRe) article.
 
 ## Coding style
 We follow ANSI style with scoping braces in their own lines, but we also have an auto formatter, so you may follow your own conventions here. However, we require that you use whitespaces between operators and operands, which makes the code far more readable than without. We won't accept contributions, which are not readable.
